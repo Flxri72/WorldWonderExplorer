@@ -44,6 +44,8 @@
 }
 
 /* Reset básico */
+/* Elimina márgenes y paddings por defecto del navegador */
+/* box-sizing: border-box incluye el padding en el ancho total */
 * {
     margin: 0;
     padding: 0;
@@ -52,6 +54,7 @@
 
 /* ============================================
    2. TIPOGRAFÍA
+   Fuente principal: Poppins de Google Fonts
    ============================================ */
 body {
     font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
