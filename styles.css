@@ -204,6 +204,7 @@ p {
 
 /* ============================================
    6. TARJETAS - Cards Design
+   Estilos para las tarjetas de destinos turísticos
    ============================================ */
 .card {
     background: var(--card-bg);
